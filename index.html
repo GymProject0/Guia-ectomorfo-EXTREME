@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Guia do Ectomorfo | Guia Completo</title>
+  <meta name="description" content="O Guia do Ectomorfo — treino, alimentação, recuperação e disciplina em um só lugar.">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      background:#050505;color:#eee;line-height:1.6;
+      overflow-x:hidden;
+    }
+    body:before{
+      content:"";position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.08;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+    }
+    .red{color:#c9151e}
+    .container{width:min(1120px,92%);margin:auto}
+    header{
+      min-height:92vh;display:flex;align-items:center;position:relative;
+      background:
+        linear-gradient(90deg,rgba(0,0,0,.97) 0%,rgba(0,0,0,.68) 48%,rgba(0,0,0,.88) 100%),
+        url("capa.png") center/cover no-repeat;
+      border-bottom:1px solid #241010;
+    }
+    header:after{
+      content:"";position:absolute;inset:0;pointer-events:none;
+      background:radial-gradient(circle at 72% 55%,rgba(185,0,10,.20),transparent 34%),
+                 linear-gradient(180deg,transparent 60%,#050505 100%);
+    }
+    .hero{position:relative;z-index:1;padding:70px 0;max-width:720px}
+    .eyebrow{letter-spacing:6px;color:#aaa;font-size:12px;text-transform:uppercase;margin-bottom:16px}
+    h1{
+      font-size:clamp(52px,9vw,105px);line-height:.85;text-transform:uppercase;
+      letter-spacing:-4px;color:#a70e16;text-shadow:0 0 24px rgba(190,0,10,.18);
+      font-weight:900;
+    }
+    .hero h2{font-size:clamp(20px,3vw,34px);text-transform:uppercase;margin:26px 0 18px;max-width:680px}
+    .hero p{color:#bdbdbd;max-width:590px;font-size:17px}
+    .btn{
+      display:inline-block;margin-top:30px;padding:17px 30px;border-radius:3px;
+      background:#b80f18;color:white;text-decoration:none;font-weight:900;
+      text-transform:uppercase;letter-spacing:1.2px;
+      box-shadow:0 0 30px rgba(184,15,24,.22);transition:.2s;
+    }
+    .btn:hover{transform:translateY(-2px);background:#d31620}
+    .price{margin-top:20px;color:#999;font-size:14px}.price strong{color:#fff;font-size:25px}
+    section{padding:90px 0;border-bottom:1px solid #171717}
+    .section-title{text-align:center;text-transform:uppercase;font-size:clamp(30px,5vw,52px);line-height:1;margin-bottom:16px}
+    .section-sub{text-align:center;color:#888;max-width:650px;margin:0 auto 48px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{
+      background:linear-gradient(145deg,#111,#080808);border:1px solid #262626;
+      padding:28px;min-height:190px;position:relative;overflow:hidden;
+    }
+    .card:before{content:"";position:absolute;top:0;left:0;width:42px;height:2px;background:#b80f18}
+    .card h3{font-size:21px;text-transform:uppercase;margin-bottom:10px}
+    .card p{color:#999;font-size:14px}
+    .number{color:#b80f18;font-weight:900;font-size:12px;letter-spacing:3px;margin-bottom:20px}
+    .offer{background:radial-gradient(circle at center,#26090b 0%,#080808 48%,#050505 100%);text-align:center}
+    .offer-box{
+      max-width:620px;margin:auto;padding:50px 30px;border:1px solid #3a1114;
+      background:rgba(4,4,4,.78);box-shadow:0 0 70px rgba(140,0,10,.12)
+    }
+    .old{text-decoration:line-through;color:#666;font-size:16px}
+    .big-price{font-size:68px;font-weight:900;color:#fff;line-height:1;margin:8px 0}
+    .small{font-size:13px;color:#888}
+    .guarantee{margin:35px auto 0;max-width:650px;color:#777;font-size:13px}
+    footer{text-align:center;padding:35px;color:#555;font-size:12px}
+    .mini-nav{position:absolute;top:25px;left:0;right:0;z-index:3}
+    .mini-nav .container{display:flex;justify-content:space-between;align-items:center}
+    .logo{font-weight:900;letter-spacing:3px;text-transform:uppercase}
+    .logo span{color:#b80f18}
+    .navlink{color:#aaa;text-decoration:none;font-size:13px;text-transform:uppercase;letter-spacing:1px}
+    @media(max-width:760px){
+      header{min-height:88vh;background-position:58% center}
+      .hero{padding-top:80px}
+      .grid{grid-template-columns:1fr}
+      section{padding:65px 0}
+      .big-price{font-size:54px}
+      .navlink{display:none}
+      h1{letter-spacing:-2px}
+    }
+  </style>
+</head>
+<body>
+
+<header id="inicio">
+  <nav class="mini-nav">
+    <div class="container">
+      <div class="logo">O GUIA DO <span>ECTOMORFO</span></div>
+      <a class="navlink" href="#conteudo">Ver conteúdo</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="hero">
+      <div class="eyebrow">Guia completo • Treino • Alimentação • Recuperação</div>
+      <h1>ECTOMORFO</h1>
+      <h2>Construa uma rotina mais inteligente para ganhar força e massa muscular.</h2>
+      <p>Um guia direto para entender treino, alimentação, descanso e os principais erros que podem atrapalhar sua evolução.</p>
+      <a class="btn" href="#oferta">QUERO O GUIA</a>
+      <div class="price">Acesso por apenas <strong>R$ 29,90</strong></div>
+    </div>
+  </div>
+</header>
+
+<section id="conteudo">
+  <div class="container">
+    <h2 class="section-title">O que você vai encontrar</h2>
+    <p class="section-sub">Conteúdo organizado para você sair da confusão e entender o básico que realmente importa.</p>
+    <div class="grid">
+      <article class="card"><div class="number">01 — TREINO</div><h3>Treine com propósito</h3><p>Aprenda princípios de progressão, técnica, frequência e recuperação para montar uma rotina mais consistente.</p></article>
+      <article class="card"><div class="number">02 — ALIMENTAÇÃO</div><h3>Coma melhor</h3><p>Entenda a importância de energia, proteínas, carboidratos, gorduras e refeições equilibradas para o crescimento.</p></article>
+      <article class="card"><div class="number">03 — RECUPERAÇÃO</div><h3>Não ignore o descanso</h3><p>Sono, pausas e recuperação fazem parte do processo. Saiba por que treinar mais nem sempre significa evoluir mais.</p></article>
+      <article class="card"><div class="number">04 — MITOS</div><h3>Ectomorfo sem complicação</h3><p>Entenda o que é mito e o que realmente importa quando falamos de biotipo e composição corporal.</p></article>
+      <article class="card"><div class="number">05 — DISCIPLINA</div><h3>Consistência</h3><p>Crie uma rotina possível de manter e acompanhe sua evolução sem depender de soluções milagrosas.</p></article>
+      <article class="card"><div class="number">06 — CHECKLIST</div><h3>Coloque em prática</h3><p>Um checklist simples para ajudar você a manter os principais hábitos da sua rotina.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="container">
+    <div class="offer-box">
+      <div class="eyebrow">Oferta especial</div>
+      <h2 class="section-title">COMECE AGORA</h2>
+      <div class="old">De R$ 49,90</div>
+      <div class="big-price">R$ 29,90</div>
+      <div class="small">Pagamento único</div>
+      <!-- TROQUE o # abaixo pelo seu link de checkout/afiliado da Kiwify -->
+      <a class="btn" href="#" onclick="alert('Coloque aqui o seu link de checkout/afiliado da Kiwify.');return false;">QUERO ACESSAR O GUIA</a>
+      <p class="guarantee">Importante: o guia é material educacional e não substitui orientação de profissionais de saúde ou educação física. Para menores de idade, alimentação e treino devem ser adequados à fase de crescimento e, quando necessário, acompanhados por responsáveis e profissionais.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 O Guia do Ectomorfo — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
